@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oli's Bakery | Santa Ana, CA</title>
+<style>
+:root {
+--primary: #b02a1e;
+--secondary: #e67e22;
+--dark: #1f2421;
+--light: #fefae0;
+--card-bg: #ffffff;
+--gray: #555555;
+}
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+background-color: var(--light);
+color: var(--dark);
+line-height: 1.6;
+}
+header {
+background-color: var(--primary);
+color: white;
+padding: 1.2rem 2rem;
+position: sticky;
+top: 0;
+z-index: 100;
+box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.nav-container {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.logo {
+font-size: 2.2rem;
+font-weight: bold;
+font-style: italic;
+color: white;
+text-decoration: none;
+}
+.nav-links a {
+color: white;
+text-decoration: none;
+margin-left: 1.5rem;
+font-weight: 600;
+}
+.hero {
+background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80') center/cover;
+color: white;
+text-align: center;
+padding: 8rem 1rem;
+}
+.hero h1 {
+font-size: 3.5rem;
+margin-bottom: 1rem;
+text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+.hero p {
+font-size: 1.3rem;
+max-width: 750px;
+margin: 0 auto 2rem;
+text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+.btn {
+background-color: var(--secondary);
+color: white;
+padding: 0.9rem 2.2rem;
+text-decoration: none;
+border-radius: 30px;
+font-weight: bold;
+display: inline-block;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+transition: transform 0.2s, background 0.2s;
+}
+.btn:hover {
+background-color: #d35400;
+transform: translateY(-2px);
+}
+section {
+padding: 4.5rem 1rem;
+max-width: 1200px;
+margin: 0 auto;
+}
+.section-title {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 0.5rem;
+color: var(--primary);
+}
+.section-subtitle {
+text-align: center;
+color: var(--gray);
+margin-bottom: 2.5rem;
+font-size: 1.1rem;
+}
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+}
+.card {
+background: var(--card-bg);
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+text-align: center;
+padding-bottom: 1.5rem;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+transition: transform 0.3s;
+}
+.card:hover {
+transform: translateY(-5px);
+}
+.card img {
+width: 100%;
+height: 240px;
+object-fit: cover;
+}
+.card-content {
+padding: 1.2rem 1rem 1rem;
+}
+.card h3 {
+color: var(--primary);
+margin-bottom: 0.5rem;
+font-size: 1.4rem;
+}
+.card p {
+color: var(--gray);
+font-size: 0.95rem;
+margin-bottom: 1rem;
+}
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+gap: 1.2rem;
+}
+.gallery-grid img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+transition: transform 0.3s;
+}
+.gallery-grid img:hover {
+transform: scale(1.04);
+}
+.contact-container {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 2rem;
+background-color: #fceade;
+border-radius: 12px;
+padding: 2.5rem;
+}
+.info-box h4 {
+color: var(--primary);
+font-size: 1.2rem;
+margin-top: 1rem;
+margin-bottom: 0.3rem;
+}
+.map-container iframe {
+width: 100%;
+height: 100%;
+min-height: 280px;
+border: 0;
+border-radius: 8px;
+}
+footer {
+background-color: var(--primary);
+color: white;
+text-align: center;
+padding: 2rem;
+margin-top: 4rem;
+}
+@media (max-width: 768px) {
+.hero h1 {
+font-size: 2.2rem;
+}
+.nav-container {
+flex-direction: column;
+gap: 1rem;
+}
+.contact-container {
+grid-template-columns: 1fr;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="nav-container">
+<a href="#" class="logo">Oli's Bakery</a>
+<nav class="nav-links">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+<div class="hero">
+<h1>Taste the Tradition. Feel the Community.</h1>
+<p>¡Bienvenidos! Fresh conchas, handcrafted tres leches cakes, savory treats, and traditional artisan breads baked daily.</p>
+<a href="tel:7145466962" class="btn">Call to Order: (714) 546-6962</a>
+</div>
+<section id="about">
+<h2 class="section-title">Welcome to Oli's Bakery</h2>
+<p class="section-subtitle">A neighborhood staple proudly serving Santa Ana with care and tradition.</p>
+<p style="text-align: center; max-width: 800px; margin: 0 auto; font-size: 1.1rem; color: #444;">
+At Oli's Bakery, every recipe is crafted using rich traditional techniques. Whether you're stopping by for a morning cafecito and concha or ordering a custom cake for a family celebration, every visit feels like home.
+</p>
+</section>
+<section id="menu">
+<h2 class="section-title">Our Fresh Specialties</h2>
+<p class="section-subtitle">Baked fresh from our ovens every single morning.</p>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=800&q=80" alt="Custom Tres Leches Cake">
+<div class="card-content">
+<h3>Custom Cakes / Pasteles</h3>
+<p>Handcrafted Tres Leches, birthday, and special celebration cakes made fresh to order.</p>
+</div>
+<div><a href="tel:7145466962" class="btn">Order Custom Cake</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Pan Dulce and Conchas">
+<div class="card-content">
+<h3>Pan Dulce & Conchas</h3>
+<p>Golden, soft conchas, orejas, and traditional sweet breads baked throughout the day.</p>
+</div>
+<div><a href="tel:7145466962" class="btn">Visit Bakery</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=800&q=80" alt="Small Dessert Pastries">
+<div class="card-content">
+<h3>Pastelitos & Mini Desserts</h3>
+<p>Rich single-serve slices, flan, and sweet treats crafted for daily cravings.</p>
+</div>
+<div><a href="tel:7145466962" class="btn">Call Daily Selection</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=800&q=80" alt="Fresh Bolillos and Artisan Bread">
+<div class="card-content">
+<h3>Fresh Bolillos & Savory Bread</h3>
+<p>Crispy, warm bolillos and teleras prepared daily for authentic tortas and meals.</p>
+</div>
+<div><a href="tel:7145466962" class="btn">Order Fresh Bread</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Seasonal Pan de Muerto and Roscas">
+<div class="card-content">
+<h3>Seasonal & Holiday Treats</h3>
+<p>Traditional Rosca de Reyes, Pan de Muerto, and holiday baked goods.</p>
+</div>
+<div><a href="tel:7145466962" class="btn">Ask About Seasonals</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Fresh Coffee and Champurrado">
+<div class="card-content">
+<h3>Hot Drinks & Coffee</h3>
+<p>Pair your sweet bread with freshly brewed coffee, hot chocolate, or champurrado.</p>
+</div>
+<div><a href="tel:7145466962" class="btn">Stop By Today</a></div>
+</div>
+</div>
+</section>
+<section id="gallery">
+<h2 class="section-title">Fresh From Our Bakery</h2>
+<p class="section-subtitle">A look inside our daily production.</p>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt="Bakery Display">
+<img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80" alt="Cake Preparation">
+<img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=600&q=80" alt="Fresh Croissants">
+<img src="https://images.unsplash.com/photo-1621236378699-8597faf6a176?auto=format&fit=crop&w=600&q=80" alt="Artisan Bread">
+</div>
+</section>
+<section id="contact">
+<h2 class="section-title">Location & Hours</h2>
+<div class="contact-container">
+<div class="info-box">
+<h4>Address</h4>
+<p>204 E Warner Ave Ste 101<br>Santa Ana, CA 92707</p>
+<h4>Phone</h4>
+<p><a href="tel:7145466962" style="color: inherit; text-decoration: underline;">(714) 546-6962</a></p>
+<h4>Hours</h4>
+<p>Monday – Saturday: 6:00 AM – 8:00 PM<br>Sunday: 6:00 AM – 6:00 PM</p>
+</div>
+<div class="map-container">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.026197116738!2d-117.8687706!3d33.714704!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dcd9a39396739d%3A0xa6eb3d22e03f0b2f!2s204%20E%20Warner%20Ave%20Ste%20101%2C%20Santa%20Ana%2C%20CA%2092707!5e0!3m2!1sen!2sus!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+</div>
+</div>
+</section>
+<footer>
+<p>&copy; 2026 Oli's Bakery. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
